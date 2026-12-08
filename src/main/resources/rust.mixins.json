@@ -1,0 +1,1 @@
+{"client":["EntityCullingMixin","ParticleCullingMixin","RenderDistanceMixin"],"compatibilityLevel":"JAVA_21","injectors":{"defaultRequire":1},"package":"com.rudra.rust.mixin","refmap":"rust.refmap.json","required":true}
