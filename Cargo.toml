@@ -1,0 +1,21 @@
+[package]
+name = "rust-core"
+version = "1.0.0"
+edition = "2021"
+description = "Rust FPS core for the Rust mod: entity culling, particle reduction and adaptive render-distance decisions. No game code lives here — pure logic plus a thin JNI bridge."
+license = "MIT"
+
+[lib]
+name = "rust_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+# The only dependency: the standard JNI binding crate. No other crates.
+jni = "0.21"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+codegen-units = 1
+panic = "abort"
